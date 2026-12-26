@@ -1,0 +1,43 @@
+[
+ {
+  "case": "ALINA, taxiway to runway",
+  "history": [
+   "domain_transfer"
+  ],
+  "degraded": [
+   "accuracy",
+   "unsafe_output_rate",
+   "MMD"
+  ],
+  "severe": [],
+  "attributes": [
+   "C",
+   "R",
+   "S"
+  ],
+  "detected": [],
+  "withheld": {
+   "CL": "no_history"
+  }
+ },
+ {
+  "case": "AssistTaxi, road to taxiway",
+  "history": [
+   "domain_transfer",
+   "fine_tuning"
+  ],
+  "degraded": [
+   "f1_score",
+   "MMD"
+  ],
+  "severe": [],
+  "attributes": [
+   "C",
+   "R"
+  ],
+  "detected": [
+   "CL"
+  ],
+  "withheld": {}
+ }
+]

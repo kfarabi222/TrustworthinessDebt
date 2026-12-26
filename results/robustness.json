@@ -1,0 +1,298 @@
+{
+ "debt_monitor": {
+  "FPR_normal": 2.3,
+  "FPR_one_attribute": 5.3,
+  "FNR_compound": 65.0,
+  "precision": 86.0,
+  "exact_of_reports": 90.4,
+  "faithfulness_exact": 79.0
+ },
+ "single_metric_same_false_alarm_rate": {
+  "by_spread": {
+   "distance to median": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 8.6,
+    "FNR_compound": 69.9,
+    "precision": 77.0,
+    "c": 1.8
+   },
+   "standard deviation": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 9.5,
+    "FNR_compound": 64.4,
+    "precision": 78.3,
+    "c": 3.1
+   },
+   "interquartile range": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 4.8,
+    "FNR_compound": 77.3,
+    "precision": 81.5,
+    "c": 4.0
+   },
+   "maximum plus standard deviation": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 9.2,
+    "FNR_compound": 64.3,
+    "precision": 78.9,
+    "c": 2.7
+   }
+  },
+  "range": {
+   "FPR_normal": [
+    2.3,
+    2.3
+   ],
+   "FPR_one_attribute": [
+    4.8,
+    9.5
+   ],
+   "FNR_compound": [
+    64.3,
+    77.3
+   ],
+   "precision": [
+    77.0,
+    81.5
+   ]
+  }
+ },
+ "two_metric_same_false_alarm_rate": {
+  "by_spread": {
+   "distance to median": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 7.7,
+    "FNR_compound": 78.0,
+    "precision": 73.0,
+    "c": 1.3
+   },
+   "standard deviation": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 8.7,
+    "FNR_compound": 72.4,
+    "precision": 75.1,
+    "c": 2.2
+   },
+   "interquartile range": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 8.1,
+    "FNR_compound": 74.3,
+    "precision": 75.2,
+    "c": 1.6
+   },
+   "maximum plus standard deviation": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 8.9,
+    "FNR_compound": 70.1,
+    "precision": 76.4,
+    "c": 1.6
+   }
+  },
+  "range": {
+   "FPR_normal": [
+    2.3,
+    2.3
+   ],
+   "FPR_one_attribute": [
+    7.7,
+    8.9
+   ],
+   "FNR_compound": [
+    70.1,
+    78.0
+   ],
+   "precision": [
+    73.0,
+    76.4
+   ]
+  }
+ },
+ "single_metric_idealized_p99": {
+  "FPR_normal": 4.5,
+  "FPR_one_attribute": 42.4,
+  "FNR_compound": 28.1,
+  "precision": 62.5
+ },
+ "debt_monitor_idealized_p95": {
+  "FPR_normal": 0.5,
+  "FPR_one_attribute": 4.3,
+  "FNR_compound": 65.4,
+  "precision": 88.8,
+  "exact_of_reports": 91.9,
+  "faithfulness_exact": 79.4
+ },
+ "debt_monitor_p90": {
+  "FPR_normal": 8.9,
+  "FPR_one_attribute": 13.4,
+  "FNR_compound": 52.0,
+  "precision": 76.3,
+  "exact_of_reports": 82.6,
+  "faithfulness_exact": 82.5
+ },
+ "debt_monitor_p97.5": {
+  "FPR_normal": 1.6,
+  "FPR_one_attribute": 3.6,
+  "FNR_compound": 68.1,
+  "precision": 89.2,
+  "exact_of_reports": 94.1,
+  "faithfulness_exact": 74.4
+ },
+ "one_link_removed": {
+  "by_link": {
+   "accuracy to C": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 4.9,
+    "FNR_compound": 65.9,
+    "precision": 86.7,
+    "exact_of_reports": 90.8,
+    "faithfulness_exact": 79.0
+   },
+   "mean_absolute_error to C": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 5.0,
+    "FNR_compound": 65.6,
+    "precision": 86.4,
+    "exact_of_reports": 90.8,
+    "faithfulness_exact": 79.0
+   },
+   "accuracy_variance to C": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 5.1,
+    "FNR_compound": 65.4,
+    "precision": 86.4,
+    "exact_of_reports": 91.5,
+    "faithfulness_exact": 79.2
+   },
+   "accuracy_variance to R": {
+    "FPR_normal": 1.6,
+    "FPR_one_attribute": 4.9,
+    "FNR_compound": 76.6,
+    "precision": 82.0,
+    "exact_of_reports": 87.7,
+    "faithfulness_exact": 79.6
+   },
+   "MMD to R": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 5.3,
+    "FNR_compound": 69.6,
+    "precision": 84.2,
+    "exact_of_reports": 89.0,
+    "faithfulness_exact": 79.0
+   },
+   "KS to R": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 5.3,
+    "FNR_compound": 65.0,
+    "precision": 86.0,
+    "exact_of_reports": 90.4,
+    "faithfulness_exact": 79.0
+   },
+   "unsafe_output_rate to S": {
+    "FPR_normal": 1.8,
+    "FPR_one_attribute": 4.7,
+    "FNR_compound": 65.2,
+    "precision": 87.3,
+    "exact_of_reports": 91.0,
+    "faithfulness_exact": 79.0
+   },
+   "attack_success_rate to Sec": {
+    "FPR_normal": 1.7,
+    "FPR_one_attribute": 1.8,
+    "FNR_compound": 66.8,
+    "precision": 94.0,
+    "exact_of_reports": 96.6,
+    "faithfulness_exact": 79.3
+   },
+   "prediction_flip_rate to P": {
+    "FPR_normal": 2.0,
+    "FPR_one_attribute": 5.0,
+    "FNR_compound": 65.2,
+    "precision": 86.7,
+    "exact_of_reports": 91.1,
+    "faithfulness_exact": 78.3
+   },
+   "explanation_stability to P": {
+    "FPR_normal": 1.7,
+    "FPR_one_attribute": 4.7,
+    "FNR_compound": 65.3,
+    "precision": 87.3,
+    "exact_of_reports": 91.4,
+    "faithfulness_exact": 4.3
+   },
+   "explanation_stability to T": {
+    "FPR_normal": 2.1,
+    "FPR_one_attribute": 5.2,
+    "FNR_compound": 65.1,
+    "precision": 86.2,
+    "exact_of_reports": 90.7,
+    "faithfulness_exact": 78.8
+   },
+   "explanation_fidelity to T": {
+    "FPR_normal": 1.6,
+    "FPR_one_attribute": 4.5,
+    "FNR_compound": 65.4,
+    "precision": 87.9,
+    "exact_of_reports": 91.8,
+    "faithfulness_exact": 3.8
+   },
+   "MMD to Res, severe": {
+    "FPR_normal": 1.6,
+    "FPR_one_attribute": 4.9,
+    "FNR_compound": 65.2,
+    "precision": 87.1,
+    "exact_of_reports": 91.7,
+    "faithfulness_exact": 79.6
+   },
+   "KS to Res, severe": {
+    "FPR_normal": 2.3,
+    "FPR_one_attribute": 5.3,
+    "FNR_compound": 66.8,
+    "precision": 85.4,
+    "exact_of_reports": 89.9,
+    "faithfulness_exact": 79.0
+   }
+  },
+  "range": {
+   "FPR_normal": [
+    1.6,
+    2.3
+   ],
+   "FPR_one_attribute": [
+    1.8,
+    5.3
+   ],
+   "FNR_compound": [
+    65.0,
+    76.6
+   ],
+   "precision": [
+    82.0,
+    94.0
+   ],
+   "exact_of_reports": [
+    87.7,
+    96.6
+   ],
+   "faithfulness_exact": [
+    3.8,
+    79.6
+   ]
+  }
+ },
+ "links_reassigned_200": {
+  "FPR_normal": 7.9,
+  "FPR_one_attribute": 15.7,
+  "FNR_compound": 54.5,
+  "precision": 73.5,
+  "exact_of_reports": 32.3,
+  "faithfulness_exact": 8.2
+ },
+ "MMD_and_KS_as_one_metric": {
+  "FPR_normal": 2.3,
+  "FPR_one_attribute": 5.0,
+  "FNR_compound": 81.2,
+  "precision": 77.8,
+  "exact_of_reports": 82.2,
+  "faithfulness_exact": 79.0
+ }
+}
